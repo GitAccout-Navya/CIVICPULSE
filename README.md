@@ -64,3 +64,41 @@ The project will be organized into separate modules for data loading, data valid
 ## Project Status
 
 Week 1 – Understand Brief and Set Up.
+
+## Week 1 – Project Status
+
+**Overall Status:** In Progress
+
+### 1. Completed Activities
+
+- Reviewed the Business Requirements Document (BRD) and project requirements.
+- Reviewed the 12 monthly CSV files covering November 2025 to October 2026.
+- Performed initial data-quality analysis on 31,722 records across 14 site contracts.
+- Identified missing values, duplicate request numbers, inconsistent categories, status variations, and date-related issues.
+- Identified 1,294 records with missing site information and 1,910 records with missing priority information.
+- Identified 129 TEST records for further review.
+- Prepared data-quality analysis scripts and supporting documentation.
+- Created the initial project structure and setup files.
+- Added the initial Python entry point (`main.py`) and Docker configuration (`Dockerfile`).
+- Prepared the technical design document covering DuckDB tables and data-validation reason codes.
+- Prepared client clarification questions based on the BRD and initial data analysis.
+
+### 2. Key Technical Decisions
+
+- Missing site information will be represented as `Unallocated` rather than automatically rejected.
+- Invalid records will be tracked with specific rejection reason codes.
+- SLA calculations will follow individual site contract rules.
+- Site-specific SLA limits, penalty rates, and monthly penalty caps must be considered.
+- Personal information such as resident names and mobile numbers must not appear in project outputs.
+
+### 3. Pending Activities
+
+- Obtain mentor/client clarification on the identified BRD questions.
+- Get approval for the technical design document.
+- Finalize DuckDB table structures and validation reason codes.
+- Complete and test the initial data-loading pipeline.
+- Verify the project setup and execution workflow with the team.
+
+### 4. Week 1 Outcome
+
+The initial project understanding, data investigation, technical planning, and repository setup activities have been carried out. The team is progressing towards implementing the data pipeline after resolving the outstanding requirements and obtaining the necessary approvals.
