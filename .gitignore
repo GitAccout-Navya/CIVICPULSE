@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CivicPulse source and generated data
+data/raw/
+data/processed/
+data/rejected/
+data/staging/
+*.duckdb
+*.db
