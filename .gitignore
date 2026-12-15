@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CivicPulse local data and generated files
+data/
+datasets/
+raw_data/
+logs/
+*.duckdb
+*.duckdb.wal
+*.parquet
