@@ -194,21 +194,7 @@ The pipeline maintains execution logs and preserves rejected records with reason
 
 ---
 
-# 9. Project Structure
-
-The project is organized into separate modules for data loading, validation, database management, analytics, dashboard development, and reporting.
-
-| File / Directory | Purpose |
-|---|---|
-| `main.py` | Initial project entry point |
-| `Dockerfile` | Container configuration |
-| `rejects_pipeline.py` | Data validation and rejection handling |
-| `monthly_loader.py` | Monthly CSV loading implementation |
-| `docs/design.md` | Technical design and database structure |
-| `data/raw/` | Original monthly CSV files |
-| `data/` | Project data directories |
-
-## 10. Data Handling Principles
+# 9. Data Handling Principles
 
 The team follows these principles throughout development:
 
@@ -224,13 +210,13 @@ The team follows these principles throughout development:
 
 ---
 
-# 11. Overall Progress – Week 1 and Week 2
+# 10. Overall Progress – Week 1 and Week 2
 
 | Development Area | Status |
 |---|---|
 | BRD review and project understanding | Completed |
 | Initial data-quality audit | Completed |
-| Project structure and environment setup | Completed |
+| Project setup and environment configuration | Completed |
 | Technical design documentation | Prepared |
 | DuckDB setup | Completed |
 | Rejects pipeline | Completed |
@@ -243,7 +229,7 @@ The team follows these principles throughout development:
 
 ---
 
-# 12. Conclusion
+# 11. Conclusion
 
 During the first two weeks, the team established the project foundation, completed the initial data investigation, configured the development environment, and implemented the core data-loading and rejection-handling pipelines.
 
